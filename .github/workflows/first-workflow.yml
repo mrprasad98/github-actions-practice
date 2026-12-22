@@ -16,7 +16,7 @@ jobs:
         run: echo "Hello Raju"
 
       - name: step name 2
-        run: echo "Build process completed"
+        run: echo "Hello Boss"
 
   job2:
     needs: job1
@@ -24,10 +24,10 @@ jobs:
 
     steps:
       - name: step name 3
-        run: echo "Job 2 success!!!"
+        run: echo "Hi!!!"
 
       - name: step name 4
-        run: echo "All tests completed - Job 2!!!"
+        run: echo "Hello!!!"
 
   job3:
      needs: job2
@@ -35,7 +35,7 @@ jobs:
 
      steps:
       - name: step name 5
-        run: echo "Job 3 success!!!"
+        run: echo "God!!!"
 
       - name: step name 6
-        run: echo "All tests completed - Job 3!!!"
+        run: echo "MAN!!!"
