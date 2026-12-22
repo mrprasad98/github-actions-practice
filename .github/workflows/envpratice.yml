@@ -18,4 +18,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Display Onboarding Environment
-        run: echo "Onboarding URL is $BASE_URL"
+        run: echo "Onboarding URL is $TEST_ENV"
