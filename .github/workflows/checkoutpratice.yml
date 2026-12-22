@@ -16,3 +16,11 @@ jobs:
 
       - name: List Project Files
         run: ls -la
+        
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+         node-version: 20
+
+      - name: Check Node Version
+        run: node --version
