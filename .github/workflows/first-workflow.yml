@@ -24,7 +24,18 @@ jobs:
 
     steps:
       - name: Testing Started
-        run: echo "Testing process started"
+        run: echo "Job 2 success!!!"
 
       - name: Testing Completed
-        run: echo "All tests completed"
+        run: echo "All tests completed - Job 2!!!"
+
+   job3:
+     needs: job2
+     runs-on: ubuntu-latest
+
+    steps:
+      - name: Testing Started
+        run: echo "Job 3 success!!!"
+
+      - name: Testing Completed
+        run: echo "All tests completed - Job 3!!!"
