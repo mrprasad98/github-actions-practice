@@ -12,10 +12,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Build Started
+      - name: step name 1
         run: echo "Build process started"
 
-      - name: Build Completed
+      - name: step name 2
         run: echo "Build process completed"
 
   job2:
@@ -23,10 +23,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Testing Started
+      - name: step name 3
         run: echo "Job 2 success!!!"
 
-      - name: Testing Completed
+      - name: step name 4
         run: echo "All tests completed - Job 2!!!"
 
   job3:
@@ -34,8 +34,8 @@ jobs:
      runs-on: ubuntu-latest
 
      steps:
-      - name: Testing Started
+      - name: step name 5
         run: echo "Job 3 success!!!"
 
-      - name: Testing Completed
+      - name: step name 6
         run: echo "All tests completed - Job 3!!!"
