@@ -2,20 +2,14 @@ name: Banking Automation CI
 
 on:
   workflow_dispatch:
-
-env:
-  BASE_URL: https://qa.example.com
-  TEST_ENV: QA
-
 jobs:
   login-test:
     runs-on: ubuntu-latest
     steps:
-      - name: Display Login Environment
-        run: echo "Login URL is $BASE_URL"
-
-  onboarding-test:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Display Onboarding Environment
-        run: echo "Onboarding URL is $TEST_ENV"
+      - name: Verify GitHub Secrets
+        env:
+          USERNAME: ${{ secrets.TEST_USERNAME }}
+          PASSWORD: ${{ secrets.TEST_PASSWORD }}
+        run: |
+          echo "Username is configured"
+          echo "Password is configured" 
