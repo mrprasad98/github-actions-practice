@@ -1,4 +1,5 @@
-name: My First Workflow
+
+name: Day 2 Learning Workflow
 
 on:
   push:
@@ -7,15 +8,23 @@ on:
   workflow_dispatch:
 
 jobs:
-  first-job:
+  build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Welcome Message
-        run: echo "Hello! My first GitHub Actions workflow is running."
+      - name: Build Started
+        run: echo "Build process started"
 
-      - name: Display Date
-        run: date
+      - name: Build Completed
+        run: echo "Build process completed"
 
-      - name: Display Message
-        run: echo "I am learning GitHub Actions."
+  test:
+    needs: build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Testing Started
+        run: echo "Testing process started"
+
+      - name: Testing Completed
+        run: echo "All tests completed"
