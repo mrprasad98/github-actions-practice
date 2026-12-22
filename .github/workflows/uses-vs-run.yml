@@ -1,0 +1,21 @@
+name: Uses vs Run Practice
+
+on:
+  workflow_dispatch:
+
+jobs:
+  learning:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Print Welcome Message
+        run: echo "Learning GitHub Actions"
+
+      - name: Check Node Version
+        run: node --version
+
+      - name: Check NPM Version
+        run: npm --version
