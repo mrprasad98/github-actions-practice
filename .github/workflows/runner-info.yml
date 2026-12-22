@@ -1,0 +1,28 @@
+
+name: Runner Information
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check-runner:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check Operating System
+        run: uname -a
+
+      - name: Check Git Version
+        run: git --version
+
+      - name: Check Node Version
+        run: node --version
+
+      - name: Check NPM Version
+        run: npm --version
+
+      - name: Check Python Version
+        run: python3 --version
+
+      - name: Check Current Directory
+        run: pwd
