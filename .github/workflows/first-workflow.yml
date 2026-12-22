@@ -1,5 +1,5 @@
 
-name: Day 2 Learning Workflow
+name: Day 2 Learning Workflow1
 
 on:
   push:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  build:
+  job1:
     runs-on: ubuntu-latest
 
     steps:
@@ -18,8 +18,8 @@ jobs:
       - name: Build Completed
         run: echo "Build process completed"
 
-  test:
-    needs: build
+  job2:
+    needs: job1
     runs-on: ubuntu-latest
 
     steps:
