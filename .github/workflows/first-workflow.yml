@@ -19,7 +19,7 @@ jobs:
         run: echo "Build process completed"
 
   test:
-    
+    needs: build
     runs-on: ubuntu-latest
 
     steps:
