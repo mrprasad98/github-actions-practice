@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: step name 1
-        run: echo "Build process started"
+        run: echo "Hello Raju"
 
       - name: step name 2
         run: echo "Build process completed"
