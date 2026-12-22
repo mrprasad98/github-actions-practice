@@ -29,11 +29,11 @@ jobs:
       - name: Testing Completed
         run: echo "All tests completed - Job 2!!!"
 
-   job3:
+  job3:
      needs: job2
      runs-on: ubuntu-latest
 
-    steps:
+     steps:
       - name: Testing Started
         run: echo "Job 3 success!!!"
 
