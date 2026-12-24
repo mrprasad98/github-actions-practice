@@ -6,10 +6,14 @@ jobs:
   login-test:
     runs-on: ubuntu-latest
     steps:
-      - name: Verify GitHub Secrets
+      - name: Verify Variables and Secrets
         env:
+          BASE_URL: ${{ vars.BASE_URL }}
+          TEST_ENV: ${{ vars.TEST_ENV }}
           USERNAME: ${{ secrets.TEST_USERNAME }}
           PASSWORD: ${{ secrets.TEST_PASSWORD }}
         run: |
+          echo "Environment: $TEST_ENV"
+          echo "Base URL: $BASE_URL"
           echo "Username is configured"
-          echo "Password is configured" 
+          echo "Password is configured"
